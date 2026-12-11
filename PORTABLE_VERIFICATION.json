@@ -1,0 +1,34 @@
+{
+  "edition": "complete_portable_windows_x64",
+  "tested_utc": "2026-12-04T16:08:37.101682+00:00",
+  "passed": true,
+  "checks": [
+    {
+      "name": "doctor",
+      "passed": true,
+      "returncode": 0
+    },
+    {
+      "name": "software_checks",
+      "passed": true,
+      "returncode": 0
+    },
+    {
+      "name": "menu_mock_demo",
+      "passed": true,
+      "returncode": 0,
+      "mock_decisions": 12,
+      "plot_written": true
+    }
+  ],
+  "relocation_scope": "Extracted on same Windows computer to a different path containing spaces; unrelated current directory and ignored external PYTHONPATH.",
+  "another_physical_computer": "not_tested",
+  "physical_fpga": "not_tested",
+  "hdl_simulation_synthesis_timing": "not_tested",
+  "bitstream_included": false,
+  "python_runtime_included": true,
+  "external_site_packages": false,
+  "source_payload_files": 8714,
+  "source_payload_bytes": 359311698,
+  "elapsed_build_and_relocation_seconds": 101.3194124000147
+}
