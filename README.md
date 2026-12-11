@@ -10,7 +10,7 @@ We trained a small neural network with reinforcement learning to choose insulin 
 
 ## Demo Video
 
-**Video:** [EC311 Final Project Demo Video](PASTE_GOOGLE_DRIVE_LINK_HERE)
+**Video:** [EC311 Final Project Demo Video](https://drive.google.com/file/d/1zGYTxyjc_vmYC_fsRfYi1pkdA1c8EEG-/view?usp=sharing)
 
 ## Project Overview
 
@@ -132,11 +132,13 @@ The timing numbers are simulated cycle counts converted to time, not board measu
 
 ## AI Use
 
-> **Team:** check this section and edit it so it matches exactly what each of you did.
+- We used AI for much of our background research and to understand how we could train a personalized insulin controller in simulation and run the trained model on an FPGA.
 
-We used Claude throughout the project. Joseph trained the reinforcement-learning model with Claude's help. AI assistance was also used to write and verify the 64-lane Verilog core and its testbenches, build the Python host environment, make the presentation slides and diagrams, and organize this repository and README.
+- AI wrote all the Python and Verilog we developed for this project, including the Python code used to train our model. Our team set the specifications and chose the model inputs, network size, reward function, and hardware architecture.
 
-We checked AI-generated work by comparing it against independent references rather than trusting it: every hardware result was compared bit-for-bit against the frozen Python model's golden vectors, the original single-lane core was kept unchanged as a baseline, and the model weights are locked with a SHA-256 hash so the hardware and software are guaranteed to use the same numbers.
+- On the software side, we used AI to revise the training code quickly as we tried different inputs, network sizes, and reward functions. On the hardware side, we tested a design with one multiplication unit, then moved to 64 parallel multiply-accumulate lanes.
+
+- This approach let us spend most of our time running tests, comparing results, and deciding what to change. We repeated that process across many versions of the model and hardware.
 
 ## Development Challenges and Lessons Learned
 
