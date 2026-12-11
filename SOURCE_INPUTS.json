@@ -1,7 +1,0 @@
-{
-  "frozen_source": "C:\\Users\\joey4334\\Documents\\Codex\\2026-12-01\\new-chat-6\\FPGA_Frozen_320k_Partner_Handoff_v1",
-  "partner_archive": "C:\\Users\\joey4334\\Downloads\\forjoseph.zip",
-  "partner_archive_sha256": "d38764ab634d8855a6aeb4684d92d3dfdc9d340deb29334feef49d08a1bf97fd",
-  "archive_paths_checked": true,
-  "reference_policy": "Copied unchanged, excluding Python bytecode caches. Never train or rewrite model files."
-}
